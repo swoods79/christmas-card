@@ -131,7 +131,7 @@ button.go:hover{filter:brightness(1.06)}
         <h2 id="dear">Dear friends,</h2>
         <p>Thank you for choosing Budget Mailboxes this year. Whether you outfitted a new community, replaced worn units or ordered a single set of keys, we are grateful you trusted us with products your residents or clients use every day.</p>
         <p>We wish you and your team a warm, joyful holiday season and a happy, prosperous New Year.</p>
-        <div class="sign"><i>With gratitude,</i><b id="who" class="all">Shannon, Monica, Meredith, Jesús, Carmen and Mary</b><span id="role">The Budget Mailboxes team</span><span id="line">(866) 931-8726</span><span class="contact"><a href="https://www.budgetmailboxes.com" target="_blank" rel="noopener">budgetmailboxes.com</a></span></div>
+        <div class="sign"><i>With gratitude,</i><b id="who" class="all">Shannon, Monica, Meredith, Jesús, Carmen and Mary</b><span id="role">The Budget Mailboxes Account Management Team</span><span id="line">(866) 931-8726</span><span class="contact"><a href="https://www.budgetmailboxes.com" target="_blank" rel="noopener">budgetmailboxes.com</a></span></div>
       </div>
     </section>
     <div class="cover" id="cover">
@@ -189,7 +189,7 @@ function personalize(){
   let raw='';try{raw=decodeURIComponent(location.hash.slice(1))}catch(e){raw=location.hash.slice(1)}
   const parts=raw.split('--'),camKey=parts.find(x=>cams[x.toLowerCase()]),cam=camKey&&cams[camKey.toLowerCase()];
   $('who').textContent=cam?cam[0]:'Shannon, Monica, Meredith, Jesús, Carmen and Mary';$('who').className=cam?'':'all';
-  $('role').textContent=cam?'Your Commercial Account Manager':'The Budget Mailboxes team';
+  $('role').textContent=cam?'Your Commercial Account Manager':'The Budget Mailboxes Account Management Team';
   $('line').textContent=cam?'Direct line '+cam[1]:'(866) 931-8726';
   const tag=parts.filter(x=>x!==camKey).join(' ').replace(/[^A-Za-z0-9 &'.-]/g,'').replace(/-/g,' ').trim();
   $('dear').textContent=tag?'Dear '+tag+',':'Dear friends,';
